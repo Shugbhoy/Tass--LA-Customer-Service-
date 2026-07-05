@@ -1224,7 +1224,7 @@ export default function App() {
             <div style={{ color: "#fff", fontWeight: 700, fontSize: 14, lineHeight: 1 }}>Local Authority · Customer Service</div>
             <div style={{ color: "rgba(255,255,255,0.5)", fontSize: 11, marginTop: 2 }}>{mod?.label.replace(/^.\s/, "")}</div>
           </div>
-          <button onClick={()=>setTab("home")} style={{
+          <button onClick={()=>setTab("welcome")} style={{
             display:"flex",flexDirection:"column",alignItems:"center",gap:2,
             background:"rgba(255,255,255,0.1)",border:"1px solid rgba(255,255,255,0.2)",
             borderRadius:8,padding:"5px 10px",cursor:"pointer",flexShrink:0,fontFamily:"inherit",
